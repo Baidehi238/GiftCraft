@@ -19,7 +19,7 @@ npm install
 # Create a .env file with your required API keys and port
 node server.js
 
-### 1. Frontend Setup
+### 2. Frontend Setup
 cd "Frontend - Upload"
 npm install
 npm run dev
